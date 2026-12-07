@@ -1,5 +1,4 @@
-# HTML.CSS-practise
-...
+
 # 👋 Hey, I'm Collins!
 
 ### Aspiring Web Developer | Future Software Engineer | Lifelong Learner
